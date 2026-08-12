@@ -55,6 +55,6 @@ botao.addEventListener("click", function(){
 
 musica.play();
 
-botao.innerHTML = "❤️ Gostou ? Aproveite Seu Site Vida ❤️";
+botao.innerHTML = "❤️ Vem aqui vem ❤️";
 
 });
