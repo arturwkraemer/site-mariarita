@@ -106,7 +106,7 @@ header p{
   background:#ff3366;
 }
 
-/* GALERIA - COMPUTADOR / NOTEBOOK */
+/* GALERIA - BASE (4 COLUNAS) */
 
 .fotos-section h2{
   text-align:center;
@@ -161,18 +161,18 @@ footer{
   }
 }
 
-/* AJUSTE EXCLUSIVO PARA TELAS DE CELULAR */
+/* FORÇA 4 COLUNAS NO CELULAR */
 
 @media (max-width: 600px) {
   .fotos {
-    grid-template-columns: repeat(2, 1fr) !important;
-    gap: 12px !important;
-    padding: 15px !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 8px !important;
+    padding: 10px !important;
   }
 
   .fotos img {
     height: auto !important;
     aspect-ratio: 1 / 1 !important;
-    border-radius: 14px !important;
+    border-radius: 8px !important;
   }
 }
