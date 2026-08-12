@@ -106,7 +106,7 @@ header p{
   background:#ff3366;
 }
 
-/* GALERIA CORRIGIDA (GRID UNIFORME) */
+/* GALERIA - COMPUTADOR / NOTEBOOK */
 
 .fotos-section h2{
   text-align:center;
@@ -116,7 +116,7 @@ header p{
 
 .fotos{
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
   padding: 40px;
   max-width: 1100px;
@@ -160,17 +160,19 @@ footer{
     opacity:0;
   }
 }
-/* AJUSTE PARA TELA DE CELULAR */
+
+/* AJUSTE EXCLUSIVO PARA TELAS DE CELULAR */
+
 @media (max-width: 600px) {
   .fotos {
-    grid-template-columns: repeat(2, 1fr); /* Força 2 colunas no celular */
-    gap: 12px;
-    padding: 15px;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+    padding: 15px !important;
   }
 
   .fotos img {
-    height: auto;
-    aspect-ratio: 1 / 1; /* Transforma as fotos em quadrados perfeitos */
-    border-radius: 14px;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    border-radius: 14px !important;
   }
 }
