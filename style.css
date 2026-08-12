@@ -160,3 +160,17 @@ footer{
     opacity:0;
   }
 }
+/* AJUSTE PARA TELA DE CELULAR */
+@media (max-width: 600px) {
+  .fotos {
+    grid-template-columns: repeat(2, 1fr); /* Força 2 colunas no celular */
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .fotos img {
+    height: auto;
+    aspect-ratio: 1 / 1; /* Transforma as fotos em quadrados perfeitos */
+    border-radius: 14px;
+  }
+}
